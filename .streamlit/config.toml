@@ -1,0 +1,31 @@
+# Workspace theme: off-white canvas, white surfaces, indigo accent
+[theme]
+base = "light"
+primaryColor = "#6655CC"
+backgroundColor = "#FAFAFD"
+secondaryBackgroundColor = "#F3F2F9"
+textColor = "#252531"
+linkColor = "#6655CC"
+borderColor = "#E7E6F0"
+# IBM Plex Sans Arabic covers both Arabic and Latin text.
+font = "IBM Plex Sans Arabic:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+headingFontWeights = [600, 600, 600]
+headingFontSizes = ["1.6rem", "1.3rem", "1.1rem", "1rem", "0.95rem", "0.9rem"]
+baseFontSize = 15
+baseRadius = "10px"
+buttonRadius = "8px"
+showWidgetBorder = true
+chartCategoricalColors = ["#6655CC", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300", "#2a78d6", "#e34948"]
+
+[theme.sidebar]
+backgroundColor = "#F4F3FA"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[server]
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false

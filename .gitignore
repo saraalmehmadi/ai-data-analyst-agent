@@ -1,0 +1,49 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.venv/
+venv/
+
+# Local chat history (SQLite) - never commit
+.chat_history/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Private datasets: only the bundled sample is tracked
+data/*
+!data/sample_sales.csv
+uploads/
+*.xlsx
+*.xls
+!tests/**/*.xlsx
+
+# Python build/test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+temp/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Optional local copies of datasets - never commit
+.local_datasets/
